@@ -1,3 +1,5 @@
+"use client";
+
 import { motion } from 'framer-motion'
 import { Briefcase, CheckCircle2 } from 'lucide-react'
 import { PROFESSIONAL_SUMMARY, EXPERIENCE } from '@/lib/portfolio-data'
