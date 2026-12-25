@@ -22,24 +22,46 @@ export const ORBIT_BADGES = [
 export const PROFESSIONAL_SUMMARY =
   "DevOps Engineer with hands-on experience in AWS, Linux, Docker, Kubernetes, Terraform, Jenkins, and Git. Worked on CI/CD pipelines for Java Spring Boot, Node.js, and Python applications, including automated builds, security checks, Docker image creation, and Kubernetes deployments. Experienced in provisioning AWS infrastructure with Terraform and deploying containerized workloads on Amazon EKS using Kubernetes and Helm. Multicloud with DevSecOps tools including SonarQube and Trivy, monitoring with Prometheus, Grafana, and CloudWatch, and automation using Ansible, Python, and Bash. Familiar with Azure and GCP cloud fundamentals."
 
-export const EXPERIENCE = {
-  role: 'DevOps Engineer Intern',
-  company: 'HisanLabs Private Limited',
-  period: 'Jan 2026 – June 2026',
-  highlights: [
-  "Worked with Git-based development workflows using feature branches, Gitflow, pull requests, merge conflict resolution, and GitHub Webhooks to trigger automated workflows when changes were pushed to repositories.",
-  "Created and maintained Jenkins CI/CD jobs for Java Spring Boot, Node.js, and Python FastAPI applications, writing Scripted Pipelines and configuring different job types for build, testing, Docker image creation, security checks, and deployment; managed Jenkins Credentials and reused common pipeline logic through Shared Libraries.",
-  "Provisioned AWS infrastructure using Terraform for VPCs, public and private subnets, Internet and NAT Gateways, Security Groups, EC2, EBS, EFS, and IAM roles and policies; configured Route 53, ACM, Application Load Balancers, and Auto Scaling Groups for DNS, TLS termination, traffic routing, and application scaling.",
-  "Created multi-stage Dockerfiles for Java, Node.js, Python, and Go services, separating build dependencies from runtime images and removing unnecessary packages and build artifacts to reduce image size; also worked with Docker networks, volumes, Docker Compose, and image publishing through Docker Hub and Amazon ECR.",
-  "Deployed containerized applications on Amazon EKS using Kubernetes Deployments, Services, ConfigMaps, Secrets, and Ingress; used Helm for Kubernetes application packaging and configuration, and Argo CD for GitOps-based deployment synchronization.",
-  "Used Ansible for basic configuration automation and wrote Python and Bash scripts to automate routine setup and system tasks.",
-  "Integrated SonarQube and Trivy into Jenkins pipelines for automated code-quality analysis and container image vulnerability scanning before deployment, adding security checks to the CI/CD workflow.",
-  "Configured AWS CloudWatch dashboards and alarms for CPU, memory, and API latency monitoring, while handling Linux administration including users and groups, file permissions, process management, log handling, cron jobs, and system-level troubleshooting.",
-  "Set up Prometheus and Grafana for Kubernetes monitoring, using Prometheus to collect application and cluster metrics and Grafana dashboards to track resource usage and service health.",
-  "Worked with Azure and GCP at a fundamental level, exploring core cloud services, IAM, networking, compute resources, and basic deployment workflows.",
-  "Worked with MySQL and MongoDB/MongoDB Atlas for application connectivity, database configuration, access, and connection management."
- ] 
-}
+export const EXPERIENCE = [
+  {
+    role: 'DevOps Engineer',
+    company: 'Shreenathji Technologies',
+    period: 'Nov 2026 – Present',
+    highlights: [
+      'Worked with Git-based development workflows using feature branches, Gitflow, pull requests, merge conflict resolution, and GitHub Webhooks to trigger automated workflows when changes were pushed to repositories.',
+      'Created and maintained Jenkins CI/CD jobs for Java Spring Boot, Node.js, and Python FastAPI applications, writing Scripted Pipelines and configuring different job types for build, testing, Docker image creation, security checks, and deployment; managed Jenkins Credentials and Secret Manager to securely use application secrets, and reused common pipeline logic through Shared Libraries.',
+      'Provisioned AWS infrastructure using Terraform for VPCs, public and private subnets, Internet and NAT Gateways, Security Groups, EC2, EBS, EFS, and IAM roles and policies; configured Route 53, ACM, Application Load Balancers, and Auto Scaling Groups for DNS, TLS termination, traffic routing, and application scaling.',
+      'Worked with MySQL and MongoDB/MongoDB Atlas for application connectivity, database configuration, access, and connection management.',
+      'Created multi-stage Dockerfiles for Java, Node.js, Python, and Go services, separating build dependencies from runtime images and also worked with Docker networks, volumes, Docker Compose, and image publishing through Docker Hub and Amazon ECR.',
+      'Used Argo CD to manage GitOps-based deployments on Kubernetes, synchronize cluster configurations with Git repositories, simplifying deployment updates and rollbacks.',
+      'Added DevSecOps practices into CI/CD pipelines using SonarQube (SAST), OWASP ZAP (DAST), and Trivy to identify code vulnerabilities, scan applications, and detect security issues in Docker images.',
+    ],
+  },
+  {
+    role: 'DevOps Engineer Intern',
+    company: 'Cloudnexus',
+    period: 'Sept 2026 – Oct 2026',
+    highlights: [
+      'Deployed containerized applications on Amazon EKS using Kubernetes Deployments, Services, ConfigMaps, Secrets, and Ingress; used Helm for Kubernetes application packaging and configuration, and Argo CD for GitOps-based deployment synchronization.',
+      'Worked with Kubernetes deployment strategies including Rolling, Blue-Green, and Canary deployments, along with rollback procedures; configured HPA, VPA, PV, and PVC and focused on zero-downtime deployments and high application availability.',
+      'Performed infrastructure and application troubleshooting by analyzing Linux system logs, application logs, deployment failures, resource utilization, and CloudWatch metrics to identify and resolve operational issues.',
+      'Integrated SonarQube and Trivy into GitHub Actions and Jenkins pipelines for automated code-quality analysis and container image vulnerability scanning before deployment, adding security checks to the CI/CD workflow.',
+      'Collaborated with development and QA teams to automate build, testing, deployment, and release workflows, troubleshoot CI/CD issues, and support reliable application releases.',
+    ],
+  },
+  {
+    role: 'DevOps Engineer Intern',
+    company: 'HisanLabs Private Limited',
+    period: 'Jan 2026 – June 2026',
+    highlights: [
+      'Set up Prometheus and Grafana to monitor Kubernetes cluster and application metrics, building dashboards to track CPU and memory utilization, resource usage, and service health.',
+      'Automated routine infrastructure setup and configuration tasks using Ansible, Python, and Bash scripts, reducing manual work and making server configuration more consistent.',
+      'Configured AWS EBS snapshot backups and performed backup verification to support data protection and recovery readiness for cloud-hosted workloads.',
+      'Worked with AWS, Azure, and GCP core services, including compute, IAM, and networking, and gained hands-on exposure to cloud infrastructure configuration and deployment workflows.',
+      'Troubleshot Linux-based application and infrastructure issues by analyzing system logs, service status, resource utilization, and network connectivity to identify deployment and runtime failures.',
+    ],
+  },
+]
 export const SKILL_GROUPS = [
   {
     title: 'Cloud Platforms',
